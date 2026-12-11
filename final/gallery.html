@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Explore the paintings, traditional handicrafts, and photography of Mengmeng Wang.">
+
+    <title>Gallery | Mengmeng Wang</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header class="site-header">
+
+        <div class="container header-inner">
+
+            <a href="index.html" class="brand">
+                <span class="eyebrow">Portfolio</span>
+                <span class="brand-name">Lorius Wang</span>
+            </a>
+
+            <nav class="navigation" aria-label="Main navigation">
+                <a href="index.html">Home</a>
+                <a href="gallery.html" aria-current="page">Gallery</a>
+                <a href="projects.html">Projects</a>
+            </nav>
+
+        </div>
+
+    </header>
+
+    <main class="container">
+
+        <!-- Page Introduction -->
+        <section class="page-intro">
+
+            <p class="eyebrow">Selected Works</p>
+
+            <h1>Gallery</h1>
+
+            <p class="page-description">
+                A collection of artworks exploring urban life and cultural traditions.
+            </p>
+
+        </section>
+
+        <!-- Gallery Filter -->
+        <div class="filter-bar" aria-label="Filter artworks">
+
+            <button type="button"
+                    class="filter-button active"
+                    data-filter="all"
+                    aria-pressed="true">
+                All Works
+            </button>
+
+            <button type="button"
+                    class="filter-button"
+                    data-filter="artworks"
+                    aria-pressed="false">
+                Artworks
+            </button>
+
+            <button type="button"
+                    class="filter-button"
+                    data-filter="handicrafts"
+                    aria-pressed="false">
+                Handicrafts
+            </button>
+
+            <button type="button"
+                    class="filter-button"
+                    data-filter="photography"
+                    aria-pressed="false">
+                Photography
+            </button>
+
+        </div>
+
+        <!-- Artwork Gallery -->
+        <section class="gallery-grid" aria-label="Artwork collection">
+
+            <!-- Artwork 1 -->
+            <article class="gallery-card" data-category="artworks">
+
+                <button type="button"
+                        class="gallery-image"
+                        aria-label="Enlarge Under the Banyan Tree">
+
+                    <img src="images/banyan.jpg"
+                         alt="Street vendors and a cyclist beneath a banyan tree">
+
+                </button>
+
+                <div class="gallery-caption">
+
+                    <p class="eyebrow">Digital Illustration</p>
+
+                    <h2>Under the Banyan Tree</h2>
+
+                    <p>
+                        An illustration of traditional street stalls sheltered by banyan trees in Guangzhou.
+                    </p>
+
+                </div>
+
+            </article>
+
+            <!-- Artwork 2 -->
+            <article class="gallery-card" data-category="artworks">
+
+                <button type="button"
+                        class="gallery-image"
+                        aria-label="Enlarge Zha Fen Road">
+
+                    <img src="images/road.jpg"
+                         alt="A row of traditional shops along Zha Fen Road"
+                         loading="lazy">
+
+                </button>
+
+                <div class="gallery-caption">
+
+                    <p class="eyebrow">Digital Illustration</p>
+
+                    <h2>Zha Fen Road</h2>
+
+                    <p>
+                        A visual exploration of an old Guangzhou street and its traditional neighborhood shops.
+                    </p>
+
+                </div>
+
+            </article>
+
+            <!-- Artwork 3 -->
+            <article class="gallery-card" data-category="artworks">
+
+                <button type="button"
+                        class="gallery-image"
+                        aria-label="Enlarge Gao Ping Repair Shop">
+
+                    <img src="images/repair.jpg"
+                         alt="Watercolor painting of Gao Ping Repair Shop"
+                         loading="lazy">
+
+                </button>
+
+                <div class="gallery-caption">
+
+                    <p class="eyebrow">Watercolor on Paper</p>
+
+                    <h2>Gao Ping Repair Shop</h2>
+
+                    <p>
+                        An old repair shop at Guangzhou Street.
+                    </p>
+
+                </div>
+
+            </article>
+
+            <!-- Artwork 4 -->
+            <article class="gallery-card" data-category="artworks">
+
+                <button type="button"
+                        class="gallery-image"
+                        aria-label="Enlarge Swimming In Digital World">
+
+                    <img src="images/digital.jpg"
+                         alt="Watercolor painting titled Swimming In Digital World"
+                         loading="lazy">
+
+                </button>
+
+                <div class="gallery-caption">
+
+                    <p class="eyebrow">Watercolor on Paper</p>
+
+                    <h2>Swimming In Digital World</h2>
+
+                    <p>
+                        A painting on our digital lives in the modern world.
+                    </p>
+
+                </div>
+
+            </article>
+
+            <!-- Handicraft 1 -->
+            <article class="gallery-card" data-category="handicrafts">
+
+                <button type="button"
+                        class="gallery-image"
+                        aria-label="Enlarge Qi Shan">
+
+                    <img src="images/fans.jpg"
+                         alt="Traditional Chinese fans decorated with lacquer patterns"
+                         loading="lazy">
+
+                </button>
+
+                <div class="gallery-caption">
+
+                    <p class="eyebrow">Traditional Handicraft</p>
+
+                    <h2>Qi Shan</h2>
+
+                    <p>
+                        Handmade fans decorated using lacquer-dyeing techniques.
+                    </p>
+
+                </div>
+
+            </article>
+
+            <!-- Handicraft 2 -->
+            <article class="gallery-card" data-category="handicrafts">
+
+                <button type="button"
+                        class="gallery-image"
+                        aria-label="Enlarge Bookmarks">
+
+                    <img src="images/bookmarks.jpg"
+                         alt="Handmade lacquer-dyed bookmarks with colorful patterns"
+                         loading="lazy">
+
+                </button>
+
+                <div class="gallery-caption">
+
+                    <p class="eyebrow">Traditional Handicraft</p>
+
+                    <h2>Bookmarks</h2>
+
+                    <p>
+                        Lacquer-dyed bookmarks.
+                    </p>
+
+                </div>
+
+            </article>
+
+            <!-- Photography 1 -->
+            <article class="gallery-card" data-category="photography">
+
+                <button type="button"
+                        class="gallery-image"
+                        aria-label="Enlarge Historical Street in Shanghai">
+
+                    <img src="images/shanghai.jpg"
+                         alt="An old Shanghai building surrounded by ivy"
+                         loading="lazy">
+
+                </button>
+
+                <div class="gallery-caption">
+
+                    <p class="eyebrow">Photography</p>
+
+                    <h2>Historical Street in Shanghai</h2>
+
+                    <p>
+                        Historical architecture and quiet greenery within a rapidly modernizing city.
+                    </p>
+
+                </div>
+
+            </article>
+
+            <!-- Photography 2 -->
+            <article class="gallery-card" data-category="photography">
+
+                <button type="button"
+                        class="gallery-image"
+                        aria-label="Enlarge Exhibition 2023">
+
+                    <img src="images/exhibition.jpg"
+                         alt="Photographs displayed at the 2023 cafe exhibition"
+                         loading="lazy">
+
+                </button>
+
+                <div class="gallery-caption">
+
+                    <p class="eyebrow">Photography Exhibition</p>
+
+                    <h2>Exhibition 2023</h2>
+
+                    <p>
+                        A Cafe in Pudong District, Shanghai.
+                    </p>
+
+                </div>
+
+            </article>
+
+            <!-- Photography 3 -->
+            <article class="gallery-card" data-category="photography">
+
+                <button type="button"
+                        class="gallery-image"
+                        aria-label="Enlarge Art District">
+
+                    <img src="images/artdistrict.jpg"
+                         alt="Ceramic artworks displayed under warm lighting"
+                         loading="lazy">
+
+                </button>
+
+                <div class="gallery-caption">
+
+                    <p class="eyebrow">Photography</p>
+
+                    <h2>Art District</h2>
+
+                    <p>
+                        Explore the changes of traditional art crafts.
+                    </p>
+
+                </div>
+
+            </article>
+
+        </section>
+
+    </main>
+
+    <!-- Image Lightbox Gallery -->
+    <dialog class="lightbox"
+            id="lightbox"
+            aria-labelledby="lightbox-caption">
+
+        <!-- Close Button -->
+        <button type="button"
+                class="lightbox-close"
+                aria-label="Close enlarged image">
+            &times;
+        </button>
+
+        <!-- Image Viewer -->
+        <div class="lightbox-viewer">
+
+            <!-- Previous Image -->
+            <button type="button"
+                    class="lightbox-prev"
+                    aria-label="Previous image">
+                &#10094;
+            </button>
+
+            <!-- Current Image -->
+            <img id="lightbox-image" alt="">
+
+            <!-- Next Image -->
+            <button type="button"
+                    class="lightbox-next"
+                    aria-label="Next image">
+                &#10095;
+            </button>
+
+        </div>
+
+        <!-- Artwork Information -->
+        <div class="lightbox-information" aria-live="polite">
+
+            <p id="lightbox-counter"></p >
+
+            <h2 id="lightbox-caption"></h2>
+
+            <p id="lightbox-description"></p>
+
+        </div>
+
+    </dialog>
+
+    <!-- Footer -->
+    <footer class="site-footer" id="contact">
+
+    <div class="container footer-inner">
+
+        <h2>Get in Touch with Me</h2>
+
+        <div class="contact-info">
+            <p class="contact-name">Lorius Wang</p>
+
+            <a href="mailto:mw5902@nyu.edu">
+                mw5902@nyu.edu
+            </a>
+        </div>
+
+    </div>
+
+</footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
